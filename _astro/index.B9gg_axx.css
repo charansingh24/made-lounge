@@ -51,8 +51,8 @@
   justify-content: flex-end;
   align-items: flex-start;
   gap: 18px;
-  padding: 140px var(--gutter) clamp(40px, 6vw, 64px);
-  max-width: calc(660px + 2 * var(--gutter));
+  padding: 160px var(--safe) var(--safe);
+  max-width: calc(760px + 2 * var(--safe));
 }
 
 .hero[data-astro-cid-lcdefpme] .pre[data-astro-cid-lcdefpme] {
