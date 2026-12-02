@@ -1,0 +1,262 @@
+.intro[data-astro-cid-lnthwwyx] {
+  padding-block: clamp(64px, 9vw, 96px) 56px;
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: 48px;
+  align-items: end;
+}
+
+.big[data-astro-cid-lnthwwyx] {
+  font-size: clamp(2.25rem, 5.5vw, 4rem) !important;
+  line-height: 1.05 !important;
+}
+
+.intro-side[data-astro-cid-lnthwwyx] {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+  font-size: 1.0625rem;
+  line-height: 1.7;
+}
+
+.layout[data-astro-cid-lnthwwyx] {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  gap: 56px;
+  align-items: start;
+  padding-bottom: clamp(80px, 10vw, 120px);
+}
+
+.index[data-astro-cid-lnthwwyx] {
+  position: sticky;
+  top: 24px;
+  border-top: 1px solid var(--brass);
+  padding-top: 12px;
+}
+
+.index[data-astro-cid-lnthwwyx] ul[data-astro-cid-lnthwwyx] {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.index[data-astro-cid-lnthwwyx] a[data-astro-cid-lnthwwyx] {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 36px;
+  align-items: center;
+  text-decoration: none;
+  color: var(--taupe);
+  font-size: .9375rem;
+}
+
+.index[data-astro-cid-lnthwwyx] a[data-astro-cid-lnthwwyx]:hover {
+  color: var(--espresso);
+}
+
+.count[data-astro-cid-lnthwwyx] {
+  font-size: .8125rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.cats[data-astro-cid-lnthwwyx] {
+  display: flex;
+  flex-direction: column;
+  gap: 72px;
+  min-width: 0;
+}
+
+.cat[data-astro-cid-lnthwwyx] {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  gap: 40px;
+  align-items: start;
+  padding-top: 32px;
+  border-top: 1px solid var(--stone);
+  scroll-margin-top: 16px;
+}
+
+.cat[data-astro-cid-lnthwwyx] .cat-photo {
+  aspect-ratio: 4 / 5;
+}
+
+.cat-body[data-astro-cid-lnthwwyx] {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+  align-items: flex-start;
+}
+
+.cat-head[data-astro-cid-lnthwwyx] {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cat-head[data-astro-cid-lnthwwyx] h2[data-astro-cid-lnthwwyx] {
+  font-size: 2.125rem;
+  line-height: 1.15;
+}
+
+.cat-head[data-astro-cid-lnthwwyx] p[data-astro-cid-lnthwwyx] {
+  max-width: 60ch;
+}
+
+.rows[data-astro-cid-lnthwwyx] {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+.rows[data-astro-cid-lnthwwyx] tr[data-astro-cid-lnthwwyx] {
+  border-top: 1px solid #e4ded5;
+}
+
+.rows[data-astro-cid-lnthwwyx] th[data-astro-cid-lnthwwyx], .rows[data-astro-cid-lnthwwyx] td[data-astro-cid-lnthwwyx] {
+  padding: 10px 0;
+  vertical-align: middle;
+  text-align: left;
+  font-weight: 400;
+}
+
+.rows[data-astro-cid-lnthwwyx] th[data-astro-cid-lnthwwyx] {
+  padding-right: 16px;
+}
+
+.name[data-astro-cid-lnthwwyx] {
+  display: block;
+  font-size: 1rem;
+}
+
+.note[data-astro-cid-lnthwwyx] {
+  display: block;
+  font-size: .8125rem;
+}
+
+.time[data-astro-cid-lnthwwyx] {
+  width: 120px;
+  font-size: .875rem;
+}
+
+.price[data-astro-cid-lnthwwyx] {
+  width: 130px;
+  white-space: nowrap;
+  text-align: right !important;
+}
+
+.was[data-astro-cid-lnthwwyx] {
+  margin-left: 8px;
+  font-size: .8125rem;
+  color: #8c8073;
+}
+
+.book[data-astro-cid-lnthwwyx] {
+  width: 72px;
+  text-align: right !important;
+}
+
+.book[data-astro-cid-lnthwwyx] a[data-astro-cid-lnthwwyx] {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  font: 500 .875rem/1 var(--sans);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-color: var(--brass);
+}
+
+.cat-body[data-astro-cid-lnthwwyx] .more {
+  min-height: 44px;
+}
+
+.source[data-astro-cid-lnthwwyx] {
+  font-size: .8125rem;
+}
+
+@media (width <= 1000px) {
+  .intro[data-astro-cid-lnthwwyx] {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .layout[data-astro-cid-lnthwwyx] {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+
+  .index[data-astro-cid-lnthwwyx] {
+    position: static;
+    min-width: 0;
+  }
+
+  .index[data-astro-cid-lnthwwyx] ul[data-astro-cid-lnthwwyx] {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding-bottom: 6px;
+  }
+
+  .index[data-astro-cid-lnthwwyx] a[data-astro-cid-lnthwwyx] {
+    white-space: nowrap;
+    border: 1px solid var(--stone);
+    border-radius: 999px;
+    padding: 0 14px;
+    background: var(--porcelain);
+  }
+
+  .count[data-astro-cid-lnthwwyx] {
+    display: none;
+  }
+
+  .cat[data-astro-cid-lnthwwyx] {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .cat[data-astro-cid-lnthwwyx] .cat-photo {
+    aspect-ratio: 16 / 7;
+  }
+}
+
+@media (width <= 560px) {
+  .rows[data-astro-cid-lnthwwyx] tr[data-astro-cid-lnthwwyx] {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas: "name price"
+                         "time book";
+    column-gap: 12px;
+    padding: 10px 0;
+  }
+
+  .rows[data-astro-cid-lnthwwyx] tr[data-astro-cid-lnthwwyx][hidden] {
+    display: none;
+  }
+
+  .rows[data-astro-cid-lnthwwyx] th[data-astro-cid-lnthwwyx], .rows[data-astro-cid-lnthwwyx] td[data-astro-cid-lnthwwyx] {
+    padding: 0;
+    width: auto;
+  }
+
+  .rows[data-astro-cid-lnthwwyx] th[data-astro-cid-lnthwwyx] {
+    grid-area: name;
+  }
+
+  .time[data-astro-cid-lnthwwyx] {
+    grid-area: time;
+  }
+
+  .price[data-astro-cid-lnthwwyx] {
+    grid-area: price;
+  }
+
+  .book[data-astro-cid-lnthwwyx] {
+    grid-area: book;
+  }
+
+  .book[data-astro-cid-lnthwwyx] a[data-astro-cid-lnthwwyx] {
+    min-height: 36px;
+  }
+}
