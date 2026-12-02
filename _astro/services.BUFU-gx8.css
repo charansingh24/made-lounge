@@ -163,9 +163,6 @@
   display: inline-flex;
   align-items: center;
   font: 500 .875rem/1 var(--sans);
-  text-decoration: underline;
-  text-underline-offset: 4px;
-  text-decoration-color: var(--brass);
 }
 
 .cat-body[data-astro-cid-lnthwwyx] .more {
