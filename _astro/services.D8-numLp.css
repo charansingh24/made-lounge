@@ -112,7 +112,7 @@
 }
 
 .rows[data-astro-cid-lnthwwyx] tr[data-astro-cid-lnthwwyx] {
-  border-top: 1px solid #e4ded5;
+  border-top: 1px solid var(--rule);
 }
 
 .rows[data-astro-cid-lnthwwyx] th[data-astro-cid-lnthwwyx], .rows[data-astro-cid-lnthwwyx] td[data-astro-cid-lnthwwyx] {
@@ -150,7 +150,7 @@
 .was[data-astro-cid-lnthwwyx] {
   margin-left: 8px;
   font-size: .8125rem;
-  color: #8c8073;
+  color: var(--muted);
 }
 
 .book[data-astro-cid-lnthwwyx] {
@@ -204,7 +204,7 @@
     border: 1px solid var(--stone);
     border-radius: 999px;
     padding: 0 14px;
-    background: var(--porcelain);
+    background: var(--sand);
   }
 
   .count[data-astro-cid-lnthwwyx] {
