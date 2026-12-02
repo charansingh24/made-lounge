@@ -347,6 +347,8 @@
 .questions[data-astro-cid-lcdefpme] {
   background: var(--sand);
   padding-block: 88px;
+  margin: 0 var(--inset) var(--inset);
+  border-radius: var(--r-tile);
 }
 
 .q-inner[data-astro-cid-lcdefpme] {

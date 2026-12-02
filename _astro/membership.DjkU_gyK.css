@@ -13,6 +13,7 @@
   padding: 36px 32px;
   background: var(--sand);
   color: var(--espresso);
+  border-radius: var(--r-tile);
 }
 
 .tier[data-astro-cid-bixxm6oe].signature {
