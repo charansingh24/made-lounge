@@ -258,11 +258,7 @@ html.lenis, html.lenis body { height: auto; }
   }
 
   .logo[data-astro-cid-nen7h5rs] .logo-full {
-    display: none;
-  }
-
-  .logo[data-astro-cid-nen7h5rs] .logo-compact {
-    display: block;
+    width: 150px;
   }
 
   .site-header[data-astro-cid-nen7h5rs] {
