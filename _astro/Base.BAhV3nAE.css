@@ -62,6 +62,11 @@
 
   --ease: cubic-bezier(0.32, 0, 0.06, 0.99);
   --gutter: clamp(16px, 4vw, 40px);
+  /* Rounded photos, after Apple's product tiles: big tiles get a large radius, cards a smaller one.
+     --inset is the breathing room around full-width photo tiles. */
+  --r-tile: clamp(18px, 2.2vw, 30px);
+  --r-card: clamp(14px, 1.4vw, 20px);
+  --inset: clamp(8px, 1vw, 14px);
   --maxw: 1360px;
 }
 
@@ -109,7 +114,10 @@ button { font: inherit; color: inherit; }
 .link:hover { text-decoration-thickness: 2px; }
 
 /* Photos and placeholders */
-.photo { position: relative; overflow: hidden; background: var(--tone, var(--sand)); }
+.photo { position: relative; overflow: hidden; background: var(--tone, var(--sand)); border-radius: var(--r-card); isolation: isolate; }
+/* A rounded tile that clips whatever sits inside it (photo, shade, copy). isolation keeps Safari clipping scaled images. */
+.tile { border-radius: var(--r-tile); overflow: hidden; isolation: isolate; }
+.tile .photo { border-radius: 0; }
 .photo > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .photo .cap { position: absolute; left: 12px; right: 12px; bottom: 12px; background: color-mix(in srgb, var(--espresso) 62%, transparent); color: var(--porcelain); font: 400 .75rem/1.45 var(--sans); padding: 6px 10px; }
 

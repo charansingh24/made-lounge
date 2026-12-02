@@ -18,7 +18,8 @@
 
 .hero[data-astro-cid-lcdefpme] {
   position: relative;
-  min-height: max(640px, 100svh);
+  margin: var(--inset) var(--inset) 0;
+  min-height: max(620px, calc(100svh - 2 * var(--inset)));
   display: flex;
   flex-direction: column;
   color: var(--porcelain);
@@ -98,7 +99,13 @@
 .split[data-astro-cid-lcdefpme] {
   display: grid;
   grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: var(--inset);
+  padding: var(--inset);
   min-height: 720px;
+}
+
+.split[data-astro-cid-lcdefpme] > .panel[data-astro-cid-lcdefpme], .split[data-astro-cid-lcdefpme] .split-photo {
+  border-radius: var(--r-tile);
 }
 
 .split[data-astro-cid-lcdefpme].reverse {
@@ -137,6 +144,8 @@
   flex: 1 1 0;
   min-width: 0;
   overflow: hidden;
+  border-radius: var(--r-card);
+  isolation: isolate;
   color: var(--porcelain);
   transition: flex-grow .7s var(--ease);
 }
@@ -148,6 +157,7 @@
 .strip[data-astro-cid-lcdefpme] .strip-photo {
   position: absolute;
   inset: 0;
+  border-radius: 0;
 }
 
 .strip[data-astro-cid-lcdefpme]:after {
@@ -273,6 +283,7 @@
 
 .lounges[data-astro-cid-lcdefpme] {
   position: relative;
+  margin-inline: var(--inset);
   min-height: 640px;
   display: grid;
   place-items: center;

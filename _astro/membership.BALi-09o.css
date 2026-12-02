@@ -189,8 +189,14 @@ tbody[data-astro-cid-bixxm6oe] tr[data-astro-cid-bixxm6oe]:last-child th[data-as
 .split[data-astro-cid-bixxm6oe] {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: var(--inset);
+  padding-inline: var(--inset);
   min-height: 600px;
   margin-bottom: clamp(80px, 10vw, 120px);
+}
+
+.split[data-astro-cid-bixxm6oe] > .panel[data-astro-cid-bixxm6oe], .split[data-astro-cid-bixxm6oe] .split-photo {
+  border-radius: var(--r-tile);
 }
 
 .split[data-astro-cid-bixxm6oe] .split-photo {
