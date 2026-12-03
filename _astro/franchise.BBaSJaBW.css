@@ -1,0 +1,323 @@
+.hero[data-astro-cid-g7dvcu6s] {
+  position: relative;
+  margin: var(--inset) var(--inset) 0;
+  min-height: 640px;
+  height: calc(100svh - 2 * var(--inset));
+  max-height: 860px;
+  display: flex;
+  color: var(--linen);
+  background: var(--espresso);
+}
+
+.shade[data-astro-cid-g7dvcu6s] {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, color-mix(in srgb, var(--espresso) 75%, transparent), color-mix(in srgb, var(--espresso) 20%, transparent) 60%, color-mix(in srgb, var(--espresso) 35%, transparent));
+}
+
+.hero-copy[data-astro-cid-g7dvcu6s] {
+  position: relative;
+  margin-top: auto;
+  padding: 160px var(--safe) var(--safe);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  max-width: calc(780px + 2 * var(--safe));
+}
+
+.hero[data-astro-cid-g7dvcu6s] .pre[data-astro-cid-g7dvcu6s] {
+  font-size: .9375rem;
+  opacity: .85;
+}
+
+.hero[data-astro-cid-g7dvcu6s] h1[data-astro-cid-g7dvcu6s] {
+  font-size: clamp(2rem, 3.1vw, 2.75rem);
+  line-height: 1.15;
+}
+
+.ctas[data-astro-cid-g7dvcu6s] {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  margin-top: 6px;
+  flex-wrap: wrap;
+}
+
+.hero-link[data-astro-cid-g7dvcu6s] {
+  color: var(--linen);
+  font: 500 .9375rem/1.4 var(--sans);
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.intro[data-astro-cid-g7dvcu6s] {
+  padding-block: clamp(80px, 10vw, 120px) 48px;
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: 48px;
+  align-items: end;
+}
+
+.body[data-astro-cid-g7dvcu6s] {
+  font-size: 1.125rem;
+  line-height: 1.7;
+}
+
+.tiers-sec[data-astro-cid-g7dvcu6s] {
+  padding-bottom: clamp(80px, 10vw, 120px);
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.tiers[data-astro-cid-g7dvcu6s] {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.tier[data-astro-cid-g7dvcu6s] {
+  background: var(--sand);
+  border-radius: var(--r-card);
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 300px;
+}
+
+.tier[data-astro-cid-g7dvcu6s] .num[data-astro-cid-g7dvcu6s] {
+  font-size: .875rem;
+  color: var(--bronze);
+}
+
+.tier[data-astro-cid-g7dvcu6s] h3[data-astro-cid-g7dvcu6s] {
+  font-size: 1.5rem;
+}
+
+.tier[data-astro-cid-g7dvcu6s] .link[data-astro-cid-g7dvcu6s] {
+  margin-top: auto;
+}
+
+.split[data-astro-cid-g7dvcu6s] {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: var(--inset);
+  padding-inline: var(--inset);
+  min-height: 640px;
+}
+
+.split[data-astro-cid-g7dvcu6s] > .panel[data-astro-cid-g7dvcu6s], .split[data-astro-cid-g7dvcu6s] .split-photo {
+  border-radius: var(--r-tile);
+}
+
+.split[data-astro-cid-g7dvcu6s] .split-photo {
+  min-height: 480px;
+}
+
+.panel[data-astro-cid-g7dvcu6s] {
+  background: var(--sand);
+  padding: clamp(48px, 7vw, 88px) clamp(24px, 5vw, 64px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 28px;
+}
+
+dl[data-astro-cid-g7dvcu6s] {
+  margin: 0;
+}
+
+dl[data-astro-cid-g7dvcu6s] div[data-astro-cid-g7dvcu6s] {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 16px 0;
+  border-top: 1px solid color-mix(in srgb, var(--espresso) 18%, var(--sand));
+}
+
+dt[data-astro-cid-g7dvcu6s] {
+  font-size: 1.25rem;
+}
+
+dd[data-astro-cid-g7dvcu6s] {
+  margin: 0;
+}
+
+.steps[data-astro-cid-g7dvcu6s] {
+  padding-block: clamp(80px, 10vw, 120px);
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+ol[data-astro-cid-g7dvcu6s] {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 32px;
+}
+
+ol[data-astro-cid-g7dvcu6s] li[data-astro-cid-g7dvcu6s] {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-top: 20px;
+  border-top: 1px solid var(--bronze);
+}
+
+.num[data-astro-cid-g7dvcu6s] {
+  font-size: .875rem;
+  font-variant-numeric: tabular-nums;
+}
+
+ol[data-astro-cid-g7dvcu6s] h3[data-astro-cid-g7dvcu6s] {
+  font-size: 1.625rem;
+}
+
+.enquire[data-astro-cid-g7dvcu6s] {
+  background: var(--espresso);
+  color: var(--linen);
+  padding-block: 96px;
+  margin: 0 var(--inset) var(--inset);
+  border-radius: var(--r-tile);
+  scroll-margin-top: 24px;
+}
+
+.enq-inner[data-astro-cid-g7dvcu6s] {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: 64px;
+  align-items: start;
+}
+
+.enq-copy[data-astro-cid-g7dvcu6s] {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.enq-copy[data-astro-cid-g7dvcu6s] p[data-astro-cid-g7dvcu6s] {
+  line-height: 1.7;
+  color: var(--on-dark-muted);
+}
+
+.enq-copy[data-astro-cid-g7dvcu6s] a[data-astro-cid-g7dvcu6s] {
+  color: var(--linen);
+}
+
+.form[data-astro-cid-g7dvcu6s] {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form[data-astro-cid-g7dvcu6s] label[data-astro-cid-g7dvcu6s] {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: .875rem;
+  color: var(--on-dark-muted);
+}
+
+.form[data-astro-cid-g7dvcu6s] input[data-astro-cid-g7dvcu6s], .form[data-astro-cid-g7dvcu6s] select[data-astro-cid-g7dvcu6s], .form[data-astro-cid-g7dvcu6s] textarea[data-astro-cid-g7dvcu6s] {
+  font: inherit;
+  font-size: 1rem;
+  color: var(--linen);
+  background: color-mix(in srgb, var(--linen) 7%, transparent);
+  border: 1px solid color-mix(in srgb, var(--linen) 22%, transparent);
+  border-radius: 12px;
+  padding: 13px 14px;
+}
+
+.form[data-astro-cid-g7dvcu6s] select[data-astro-cid-g7dvcu6s] option[data-astro-cid-g7dvcu6s] {
+  color: var(--espresso);
+}
+
+.form[data-astro-cid-g7dvcu6s] input[data-astro-cid-g7dvcu6s]:focus-visible, .form[data-astro-cid-g7dvcu6s] select[data-astro-cid-g7dvcu6s]:focus-visible, .form[data-astro-cid-g7dvcu6s] textarea[data-astro-cid-g7dvcu6s]:focus-visible {
+  outline: 2px solid var(--sand);
+  outline-offset: 2px;
+}
+
+.form[data-astro-cid-g7dvcu6s] input[data-astro-cid-g7dvcu6s]::placeholder {
+  color: color-mix(in srgb, var(--linen) 45%, transparent);
+}
+
+.form[data-astro-cid-g7dvcu6s] .two[data-astro-cid-g7dvcu6s] {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.form[data-astro-cid-g7dvcu6s] .check[data-astro-cid-g7dvcu6s] {
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+
+.form[data-astro-cid-g7dvcu6s] .check[data-astro-cid-g7dvcu6s] input[data-astro-cid-g7dvcu6s] {
+  width: 18px;
+  height: 18px;
+  padding: 0;
+}
+
+.form[data-astro-cid-g7dvcu6s] .btn[data-astro-cid-g7dvcu6s] {
+  align-self: flex-start;
+  margin-top: 6px;
+}
+
+.form[data-astro-cid-g7dvcu6s] .btn[data-astro-cid-g7dvcu6s]:disabled {
+  opacity: .6;
+  cursor: default;
+}
+
+.hp[data-astro-cid-g7dvcu6s] {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.status[data-astro-cid-g7dvcu6s] {
+  min-height: 1.5em;
+  color: var(--sand);
+}
+
+@media (width <= 900px) {
+  .intro[data-astro-cid-g7dvcu6s], .enq-inner[data-astro-cid-g7dvcu6s], .split[data-astro-cid-g7dvcu6s] {
+    grid-template-columns: 1fr;
+  }
+
+  .tiers[data-astro-cid-g7dvcu6s], ol[data-astro-cid-g7dvcu6s] {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .split[data-astro-cid-g7dvcu6s] .split-photo {
+    min-height: 320px;
+  }
+}
+
+@media (width <= 560px) {
+  .tiers[data-astro-cid-g7dvcu6s], ol[data-astro-cid-g7dvcu6s], .form[data-astro-cid-g7dvcu6s] .two[data-astro-cid-g7dvcu6s] {
+    grid-template-columns: 1fr;
+  }
+
+  .tier[data-astro-cid-g7dvcu6s] {
+    min-height: 0;
+  }
+
+  .hero-copy[data-astro-cid-g7dvcu6s] {
+    padding-bottom: 104px;
+  }
+
+  .hero-link[data-astro-cid-g7dvcu6s] {
+    display: none;
+  }
+}

@@ -27,65 +27,106 @@
   overflow: hidden;
 }
 
-.hero[data-astro-cid-lcdefpme] .hero-media img {
-  object-position: center 40%;
-}
-
 .hero-scrim[data-astro-cid-lcdefpme] {
   position: absolute;
   inset: 0;
   background: color-mix(in srgb, var(--espresso) 52%, transparent);
 }
 
+.hero[data-astro-cid-lcdefpme] .hero-media img {
+  object-position: center 38%;
+  animation: 26s ease-in-out infinite alternate hero-drift;
+}
+
+.hero[data-astro-cid-lcdefpme].paused .hero-media img {
+  animation-play-state: paused;
+}
+
+@keyframes hero-drift {
+  from {
+    transform: scale(1.02);
+  }
+
+  to {
+    transform: scale(1.08) translateX(-1.2%);
+  }
+}
+
 .hero-shade[data-astro-cid-lcdefpme] {
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, color-mix(in srgb, var(--espresso) 72%, transparent), color-mix(in srgb, var(--espresso) 18%, transparent) 55%, color-mix(in srgb, var(--espresso) 35%, transparent));
+  background: linear-gradient(to top, color-mix(in srgb, var(--espresso) 55%, transparent), transparent 45%), linear-gradient(to bottom, color-mix(in srgb, var(--espresso) 35%, transparent), transparent 22%);
 }
 
 .hero-copy[data-astro-cid-lcdefpme] {
   position: relative;
-  flex: 1;
+  margin-top: auto;
+  padding: 160px var(--safe) calc(var(--safe) + 4px);
   display: flex;
   flex-direction: column;
-  justify-content: flex-end;
-  align-items: flex-start;
+  align-items: center;
   gap: 18px;
-  padding: 160px var(--safe) var(--safe);
-  max-width: calc(760px + 2 * var(--safe));
-}
-
-.hero[data-astro-cid-lcdefpme] .pre[data-astro-cid-lcdefpme] {
-  font: 400 .9375rem/1.4 var(--sans);
-  opacity: .85;
+  text-align: center;
+  width: 100%;
 }
 
 .hero[data-astro-cid-lcdefpme] h1[data-astro-cid-lcdefpme] {
-  font-size: clamp(2rem, 3.1vw, 2.75rem);
-  line-height: 1.15;
+  font-size: clamp(1.5rem, 2vw, 1.75rem);
+  line-height: 1.2;
+  letter-spacing: .02em;
 }
 
-.hero-ctas[data-astro-cid-lcdefpme] {
-  display: flex;
-  gap: 24px;
-  flex-wrap: wrap;
-  align-items: center;
-  margin-top: 6px;
-}
-
-.hero-link[data-astro-cid-lcdefpme] {
-  color: var(--linen);
-  font: 500 .9375rem/1.4 var(--sans);
-  min-height: 44px;
+.hero-discover[data-astro-cid-lcdefpme] {
   display: inline-flex;
   align-items: center;
+  min-height: 44px;
+  padding: 0 28px;
+  border: 1px solid color-mix(in srgb, var(--linen) 70%, transparent);
+  border-radius: 999px;
+  color: var(--linen);
+  text-decoration: none;
+  font: 500 .8125rem/1 var(--sans);
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  transition: background-color .3s var(--ease);
 }
 
-.visit-sm[data-astro-cid-lcdefpme] {
-  display: none;
+.hero-discover[data-astro-cid-lcdefpme]:hover {
+  opacity: 1;
+  background: color-mix(in srgb, var(--linen) 14%, transparent);
+}
+
+.hero-pause[data-astro-cid-lcdefpme] {
+  position: absolute;
+  left: var(--safe);
+  bottom: calc(var(--safe) + 4px);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid color-mix(in srgb, var(--linen) 60%, transparent);
+  background: none;
   color: var(--linen);
-  min-height: 44px;
-  align-items: center;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.hero-pause[data-astro-cid-lcdefpme] .i-play[data-astro-cid-lcdefpme], .hero[data-astro-cid-lcdefpme].paused .hero-pause[data-astro-cid-lcdefpme] .i-pause[data-astro-cid-lcdefpme] {
+  display: none;
+}
+
+.hero[data-astro-cid-lcdefpme].paused .hero-pause[data-astro-cid-lcdefpme] .i-play[data-astro-cid-lcdefpme] {
+  display: block;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero[data-astro-cid-lcdefpme] .hero-media img {
+    animation: none;
+  }
+
+  .hero-pause[data-astro-cid-lcdefpme] {
+    display: none;
+  }
 }
 
 .split[data-astro-cid-lcdefpme] {
@@ -428,12 +469,18 @@
 }
 
 @media (width <= 720px) {
-  .visit-sm[data-astro-cid-lcdefpme] {
-    display: inline-flex;
-    margin-top: -8px;
-  }
-
   .hero-copy[data-astro-cid-lcdefpme] {
     padding-bottom: 104px;
+  }
+
+  .hero-pause[data-astro-cid-lcdefpme] {
+    top: var(--safe);
+    right: var(--safe);
+    left: auto;
+    bottom: auto;
+  }
+
+  .hero[data-astro-cid-lcdefpme] .hero-media img {
+    object-position: 60% center;
   }
 }
