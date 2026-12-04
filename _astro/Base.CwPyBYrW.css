@@ -733,7 +733,7 @@ li[data-astro-cid-3gvivcyj] a[data-astro-cid-3gvivcyj][aria-current="page"] {
 .mc[data-astro-cid-z3hkvgvp] {
   position: fixed;
   right: calc(var(--inset) + var(--safe));
-  bottom: calc(var(--inset) + var(--safe) + 4px);
+  bottom: calc(var(--inset) + var(--safe) + 14px);
   z-index: 30;
   display: flex;
   flex-direction: column;

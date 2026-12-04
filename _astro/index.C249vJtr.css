@@ -35,21 +35,6 @@
 
 .hero[data-astro-cid-lcdefpme] .hero-media img {
   object-position: center 38%;
-  animation: 26s ease-in-out infinite alternate hero-drift;
-}
-
-.hero[data-astro-cid-lcdefpme].paused .hero-media img {
-  animation-play-state: paused;
-}
-
-@keyframes hero-drift {
-  from {
-    transform: scale(1.02);
-  }
-
-  to {
-    transform: scale(1.08) translateX(-1.2%);
-  }
 }
 
 .hero-shade[data-astro-cid-lcdefpme] {
@@ -61,19 +46,20 @@
 .hero-copy[data-astro-cid-lcdefpme] {
   position: relative;
   margin-top: auto;
-  padding: 160px var(--safe) calc(var(--safe) + 4px);
+  padding: 160px var(--safe) calc(var(--safe) + 14px);
   display: flex;
   flex-direction: column;
-  align-items: center;
-  gap: 18px;
-  text-align: center;
+  align-items: flex-start;
+  gap: 28px;
+  text-align: left;
   width: 100%;
 }
 
 .hero[data-astro-cid-lcdefpme] h1[data-astro-cid-lcdefpme] {
-  font-size: clamp(1.5rem, 2vw, 1.75rem);
-  line-height: 1.2;
-  letter-spacing: .02em;
+  font-size: clamp(2.5rem, 5.4vw, 5rem);
+  line-height: 1.04;
+  letter-spacing: -.005em;
+  max-width: 9.5em;
 }
 
 .hero-discover[data-astro-cid-lcdefpme] {
@@ -94,39 +80,6 @@
 .hero-discover[data-astro-cid-lcdefpme]:hover {
   opacity: 1;
   background: color-mix(in srgb, var(--linen) 14%, transparent);
-}
-
-.hero-pause[data-astro-cid-lcdefpme] {
-  position: absolute;
-  left: var(--safe);
-  bottom: calc(var(--safe) + 4px);
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
-  border: 1px solid color-mix(in srgb, var(--linen) 60%, transparent);
-  background: none;
-  color: var(--linen);
-  display: grid;
-  place-items: center;
-  cursor: pointer;
-}
-
-.hero-pause[data-astro-cid-lcdefpme] .i-play[data-astro-cid-lcdefpme], .hero[data-astro-cid-lcdefpme].paused .hero-pause[data-astro-cid-lcdefpme] .i-pause[data-astro-cid-lcdefpme] {
-  display: none;
-}
-
-.hero[data-astro-cid-lcdefpme].paused .hero-pause[data-astro-cid-lcdefpme] .i-play[data-astro-cid-lcdefpme] {
-  display: block;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .hero[data-astro-cid-lcdefpme] .hero-media img {
-    animation: none;
-  }
-
-  .hero-pause[data-astro-cid-lcdefpme] {
-    display: none;
-  }
 }
 
 .split[data-astro-cid-lcdefpme] {
@@ -471,13 +424,6 @@
 @media (width <= 720px) {
   .hero-copy[data-astro-cid-lcdefpme] {
     padding-bottom: 104px;
-  }
-
-  .hero-pause[data-astro-cid-lcdefpme] {
-    top: var(--safe);
-    right: var(--safe);
-    left: auto;
-    bottom: auto;
   }
 
   .hero[data-astro-cid-lcdefpme] .hero-media img {
