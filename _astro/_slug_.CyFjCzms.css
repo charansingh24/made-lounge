@@ -131,7 +131,7 @@
 .hero[data-astro-cid-ainiv466] {
   position: relative;
   margin: var(--inset) var(--inset) 0;
-  min-height: min(760px, 92svh);
+  min-height: max(620px, calc(100svh - 2 * var(--inset)));
   display: flex;
   align-items: flex-end;
   color: var(--linen);
@@ -276,7 +276,7 @@ h1[data-astro-cid-ainiv466] {
 
 .menu-tile[data-astro-cid-ainiv466] {
   position: relative;
-  margin: clamp(56px, 7vw, 96px) var(--inset) clamp(56px, 7vw, 96px);
+  margin: var(--inset) var(--inset);
   min-height: clamp(260px, 24vw, 340px);
   display: flex;
   align-items: flex-end;
