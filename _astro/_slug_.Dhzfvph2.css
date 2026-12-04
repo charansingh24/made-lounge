@@ -1,5 +1,5 @@
 .lg[data-astro-cid-ainiv466] {
-  padding-block: clamp(64px, 8vw, 104px);
+  padding-block: 0 var(--inset);
   display: flex;
   flex-direction: column;
   gap: 40px;
@@ -185,7 +185,7 @@ h1[data-astro-cid-ainiv466] {
 }
 
 .details[data-astro-cid-ainiv466] {
-  padding-block: clamp(72px, 9vw, 112px);
+  padding-block: clamp(48px, 5vw, 72px);
   display: grid;
   grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
   gap: 32px 48px;
