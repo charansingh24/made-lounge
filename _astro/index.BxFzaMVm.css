@@ -27,6 +27,12 @@
   overflow: hidden;
 }
 
+.hero-depth[data-astro-cid-lcdefpme] {
+  position: absolute;
+  inset: -5%;
+  will-change: transform;
+}
+
 .hero-scrim[data-astro-cid-lcdefpme] {
   position: absolute;
   inset: 0;
