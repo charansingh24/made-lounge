@@ -155,7 +155,7 @@
 .strips[data-astro-cid-lcdefpme] {
   display: flex;
   gap: 8px;
-  height: 600px;
+  height: clamp(560px, 42vw, 880px);
 }
 
 .strip[data-astro-cid-lcdefpme] {
@@ -246,6 +246,18 @@
   font-size: .9375rem;
 }
 
+.bleed[data-astro-cid-lcdefpme] {
+  padding-inline: var(--inset);
+}
+
+.bleed[data-astro-cid-lcdefpme] > .sec-head[data-astro-cid-lcdefpme] {
+  padding-inline: calc(var(--safe) - var(--inset));
+}
+
+.med-inner[data-astro-cid-lcdefpme] {
+  padding-inline: var(--safe);
+}
+
 .houses[data-astro-cid-lcdefpme] {
   padding-top: clamp(80px, 10vw, 120px);
   display: flex;
@@ -261,7 +273,7 @@
 
 .house[data-astro-cid-lcdefpme] {
   position: relative;
-  min-height: 640px;
+  min-height: clamp(560px, 46vw, 960px);
   border-radius: var(--r-tile);
   overflow: hidden;
   isolation: isolate;
